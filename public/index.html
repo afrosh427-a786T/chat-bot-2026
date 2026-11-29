@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Chatbot</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M18 22c0-3.3 2.7-6 6-6h16c3.3 0 6 2.7 6 6v14c0 3.3-2.7 6-6 6H29l-9 7v-7h-2c-3.3 0-6-2.7-6-6V22z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='29' r='2.5' fill='%23ffffff'/%3E%3Ccircle cx='32' cy='29' r='2.5' fill='%23ffffff'/%3E%3Ccircle cx='39' cy='29' r='2.5' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <a href="#chat" class="brand" id="brandLink">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="11" fill="url(#logoGrad)" />
+              <path d="M11.5 14.5C11.5 12.567 13.067 11 15 11H25C26.933 11 28.5 12.567 28.5 14.5V22.5C28.5 24.433 26.933 26 25 26H18.5L13 30V26H15C13.067 26 11.5 24.433 11.5 22.5V14.5Z" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+              <circle cx="16.5" cy="18.5" r="1.5" fill="#ffffff" />
+              <circle cx="20" cy="18.5" r="1.5" fill="#ffffff" />
+              <circle cx="23.5" cy="18.5" r="1.5" fill="#ffffff" />
+              <defs>
+                <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0d9488" />
+                  <stop offset="1" stop-color="#1d4ed8" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>My Chatbot</strong>
+            <small>Rule-Based Q&amp;A</small>
+          </span>
+        </a>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-action">
+        <button id="newChatBtn" class="btn-new-chat" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+          </svg>
+          <span>New Chat</span>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Views">
+        <button class="nav-item active" data-view="chat" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linejoin="round" />
+          </svg>
+          <span>Chat</span>
+        </button>
+        <button class="nav-item" data-view="dashboard" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="9" rx="1.5" />
+            <rect x="14" y="3" width="7" height="5" rx="1.5" />
+            <rect x="14" y="12" width="7" height="9" rx="1.5" />
+            <rect x="3" y="16" width="7" height="5" rx="1.5" />
+          </svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="history" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M3 3v5h5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Chat History</span>
+          <span id="historyBadge" class="nav-badge">0</span>
+        </button>
+        <button class="nav-item" data-view="about" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 16v-4M12 8h.01" stroke-linecap="round" />
+          </svg>
+          <span>About My Chatbot</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="clearChatBtn" class="btn-clear-chat" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M8 6V4h8v2m-9 0v14a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Clear Chat</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-container">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Open navigation menu">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <h1 id="viewTitle" class="topbar-title">My Chatbot</h1>
+            <span id="viewSubtitle" class="topbar-subtitle">Database-driven Q&amp;A assistant</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="db-pill" id="dbStatusPill">200 Q&amp;As Loaded</span>
+        </div>
+      </header>
+
+      <!-- View: Chat -->
+      <main id="chatView" class="view active" aria-label="Chat">
+        <div id="messagesContainer" class="messages-container">
+          <!-- Welcome screen when empty / new chat -->
+          <div id="welcomeState" class="welcome-state">
+            <div class="welcome-badge" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="12" fill="url(#welcomeGrad)" />
+                <path d="M11.5 14.5C11.5 12.567 13.067 11 15 11H25C26.933 11 28.5 12.567 28.5 14.5V22.5C28.5 24.433 26.933 26 25 26H18.5L13 30V26H15C13.067 26 11.5 24.433 11.5 22.5V14.5Z" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+                <circle cx="16.5" cy="18.5" r="1.5" fill="#ffffff" />
+                <circle cx="20" cy="18.5" r="1.5" fill="#ffffff" />
+                <circle cx="23.5" cy="18.5" r="1.5" fill="#ffffff" />
+                <defs>
+                  <linearGradient id="welcomeGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0d9488" />
+                    <stop offset="1" stop-color="#1d4ed8" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <h2 class="welcome-heading">Welcome to My Chatbot! Ask me a question.</h2>
+            <p class="welcome-subtext">
+              I search my built-in 200-question database to find the exact matching answer.
+            </p>
+            <div class="suggested-section">
+              <span class="suggested-label">Try asking from the database:</span>
+              <div id="suggestedQuestions" class="suggested-grid"></div>
+            </div>
+          </div>
+
+          <!-- Conversation Messages -->
+          <div id="messagesList" class="messages-list" aria-live="polite"></div>
+        </div>
+
+        <!-- Composer -->
+        <div class="composer-wrapper">
+          <form id="chatForm" class="composer-form" novalidate>
+            <label for="messageInput" class="sr-only">Type your question</label>
+            <textarea
+              id="messageInput"
+              class="composer-input"
+              rows="1"
+              placeholder="Ask a question..."
+              maxlength="500"
+              autocomplete="off"
+            ></textarea>
+            <button id="sendBtn" class="send-btn" type="submit" aria-label="Send message">
+              <span>Send</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linejoin="round" stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+          <p id="inputError" class="input-error" role="alert" hidden></p>
+        </div>
+      </main>
+
+      <!-- View: Dashboard -->
+      <section id="dashboardView" class="view" aria-label="Dashboard" hidden>
+        <div class="page-scroll">
+          <div class="dashboard-header-row">
+            <div>
+              <h2>Dashboard</h2>
+              <p class="muted-text">Live statistics from the Q&amp;A database and your chat activity.</p>
+            </div>
+            <button id="dashNewChatBtn" class="btn-primary" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+              </svg>
+              <span>Start New Chat</span>
+            </button>
+          </div>
+
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-label">Questions in Database</span>
+              <strong id="statTotalQuestions" class="stat-value">0</strong>
+              <span class="stat-note">Verified built-in Q&amp;A entries</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Conversations</span>
+              <strong id="statConversations" class="stat-value">0</strong>
+              <span class="stat-note">Saved in your browser history</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Questions Asked (Session)</span>
+              <strong id="statSessionQuestions" class="stat-value">0</strong>
+              <span class="stat-note">Submitted during this session</span>
+            </article>
+          </div>
+
+          <!-- Popular Questions -->
+          <div class="panel-card">
+            <div class="panel-head">
+              <h3>Popular Questions</h3>
+              <span class="muted-text">Selected from the dataset — click any question to ask</span>
+            </div>
+            <div id="popularQuestionsList" class="popular-grid"></div>
+          </div>
+
+          <!-- Searchable Question Database -->
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h3>Searchable Question Database</h3>
+                <span id="dbFilterCount" class="muted-text">Showing all questions</span>
+              </div>
+              <div class="db-controls">
+                <input
+                  id="dbSearchInput"
+                  type="search"
+                  class="search-input"
+                  placeholder="Search questions..."
+                  aria-label="Search question database"
+                />
+                <select id="dbCategorySelect" class="select-input" aria-label="Filter by category">
+                  <option value="all">All Categories</option>
+                </select>
+              </div>
+            </div>
+            <div id="dbQuestionsList" class="db-questions-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View: Chat History -->
+      <section id="historyView" class="view" aria-label="Chat History" hidden>
+        <div class="page-scroll">
+          <div class="dashboard-header-row">
+            <div>
+              <h2>Chat History</h2>
+              <p class="muted-text">Revisit previous conversations stored locally in your browser.</p>
+            </div>
+            <button id="historyNewChatBtn" class="btn-primary" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+              </svg>
+              <span>New Chat</span>
+            </button>
+          </div>
+          <div id="historyList" class="history-list"></div>
+        </div>
+      </section>
+
+      <!-- View: About -->
+      <section id="aboutView" class="view" aria-label="About My Chatbot" hidden>
+        <div class="page-scroll">
+          <div class="panel-card about-card">
+            <div class="about-hero">
+              <span class="brand-logo" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="40" rx="12" fill="url(#aboutGrad)" />
+                  <path d="M11.5 14.5C11.5 12.567 13.067 11 15 11H25C26.933 11 28.5 12.567 28.5 14.5V22.5C28.5 24.433 26.933 26 25 26H18.5L13 30V26H15C13.067 26 11.5 24.433 11.5 22.5V14.5Z" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+                  <circle cx="16.5" cy="18.5" r="1.5" fill="#ffffff" />
+                  <circle cx="20" cy="18.5" r="1.5" fill="#ffffff" />
+                  <circle cx="23.5" cy="18.5" r="1.5" fill="#ffffff" />
+                  <defs>
+                    <linearGradient id="aboutGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#0d9488" />
+                      <stop offset="1" stop-color="#1d4ed8" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </span>
+              <div>
+                <h2>About My Chatbot</h2>
+                <p class="muted-text">Rule-Based Question &amp; Answer Application</p>
+              </div>
+            </div>
+
+            <div class="about-body">
+              <p>
+                <strong>My Chatbot</strong> is a rule-based information chatbot that searches its own
+                built-in question-and-answer database to answer user questions.
+              </p>
+              <p>
+                Unlike generative AI services, My Chatbot does not connect to any external AI API or
+                generate new text on its own. Instead, when you submit a question, it matches your
+                query against its structured local database of 200 question-and-answer entries and
+                returns the corresponding stored answer.
+              </p>
+
+              <h3>How It Works</h3>
+              <ul class="about-list">
+                <li>Searches a built-in 200-entry Q&amp;A database.</li>
+                <li>Handles differences in capitalization, extra spacing, punctuation, and simple wording variations.</li>
+                <li>Preserves the stored answer text without inventing or rewriting information.</li>
+                <li>Displays a helpful fallback message when no reliable match exists in the database.</li>
+              </ul>
+
+              <h3>Founders Information (From Database)</h3>
+              <p>
+                According to the built-in dataset, Afrosh A and Dinesh R are the founders of the My
+                Chatbot app. They are students of AVS Engineering College who created My Chatbot to
+                provide useful information and help users learn.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Clear Chat Confirmation Modal -->
+  <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="modal-card">
+      <h3 id="confirmTitle">Clear current chat?</h3>
+      <p id="confirmDesc">
+        This will delete all messages in the current conversation. This action cannot be undone.
+      </p>
+      <div class="modal-actions">
+        <button id="cancelClearBtn" class="btn-secondary" type="button">Cancel</button>
+        <button id="confirmClearBtn" class="btn-danger" type="button">Clear Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="matcher.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

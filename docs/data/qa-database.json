@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "category": "Programming & DSA",
+    "question": "What is a Programming Language?",
+    "answer": "A programming language is used to give instructions to a computer.\nIt helps humans communicate with computers.\nIt follows specific rules called syntax.\nExamples: C, C++, Java, Python, and JavaScript.\nProgramming languages are used to develop software, apps, and websites."
+  },
+  {
+    "id": 2,
+    "category": "Programming & DSA",
+    "question": "Why are Programming Languages created?",
+    "answer": "Computers need instructions to perform tasks.\nProgramming languages help humans write these instructions.\nThey make software development easier and more efficient.\nThey help solve mathematical and real-world problems.\nThey are used to create applications, games, websites, and operating systems."
+  },
+  {
+    "id": 3,
+    "category": "Programming & DSA",
+    "question": "What are the main types of Programming Languages?",
+    "answer": "Procedural languages organize programs into procedures or functions.\nObject-oriented languages organize programs using classes and objects.\nFunctional languages focus on functions and expressions.\nScripting languages automate tasks and control applications.\nExamples include C, Java, Haskell, and JavaScript."
+  },
+  {
+    "id": 4,
+    "category": "Programming & DSA",
+    "question": "What is the difference between a Compiler and an Interpreter?",
+    "answer": "A compiler translates source code into another form before execution.\nAn interpreter executes code through an interpreter program.\nCompilers commonly generate machine code or intermediate code.\nInterpreters may execute instructions one at a time or in other ways.\nC commonly uses compilation, while Python commonly uses an interpreter."
+  },
+  {
+    "id": 5,
+    "category": "Programming & DSA",
+    "question": "What is the difference between High-Level and Low-Level Languages?",
+    "answer": "High-level languages are easier for humans to read and write.\nThey hide many hardware-related details.\nLow-level languages are closer to machine instructions.\nMachine language and assembly language are low-level languages.\nC is often called a middle-level language because it supports both high-level programming and low-level operations."
+  },
+  {
+    "id": 6,
+    "category": "Programming & DSA",
+    "question": "What is C Programming Language?",
+    "answer": "C is a general-purpose programming language.\nIt was designed for efficient and structured programming.\nIt supports procedural programming using functions.\nIt provides features for working with memory and hardware.\nIt is used in operating systems, embedded systems, and applications."
+  },
+  {
+    "id": 7,
+    "category": "Programming & DSA",
+    "question": "Who developed C, and when was it created?",
+    "answer": "Dennis Ritchie developed the C programming language.\nIt was developed at Bell Labs in the United States.\nIts development began in the early 1970s.\nC became widely known in 1972.\nIt was developed as part of the evolution of the Unix operating system."
+  },
+  {
+    "id": 8,
+    "category": "Programming & DSA",
+    "question": "Why was C created?",
+    "answer": "C was created to make system programming more efficient.\nIt was developed to help implement the Unix operating system.\nIt provided better portability than earlier machine-dependent languages.\nIt allowed programmers to work closely with computer hardware.\nIt combined efficient execution with a relatively simple programming structure."
+  },
+  {
+    "id": 9,
+    "category": "Programming & DSA",
+    "question": "What is C++?",
+    "answer": "C++ is a general-purpose programming language.\nIt supports procedural and object-oriented programming.\nIt provides features such as classes, objects, and inheritance.\nIt is designed for efficient and high-performance applications.\nIt is used in games, operating systems, and software development."
+  },
+  {
+    "id": 10,
+    "category": "Programming & DSA",
+    "question": "Who developed C++, and when was it created?",
+    "answer": "Bjarne Stroustrup developed C++.\nIt was developed at Bell Labs.\nIts development began in 1979.\nIt was initially called \"C with Classes\".\nThe name C++ was introduced in 1983."
+  },
+  {
+    "id": 11,
+    "category": "Programming & DSA",
+    "question": "Why was C++ created?",
+    "answer": "C++ was created to extend the capabilities of C.\nIt introduced object-oriented programming features.\nIt supports classes and objects for organizing programs.\nIt allows programmers to build large and complex applications.\nIt retains much of C's efficiency and low-level capabilities."
+  },
+  {
+    "id": 12,
+    "category": "Programming & DSA",
+    "question": "What is Java?",
+    "answer": "Java is a high-level, general-purpose programming language.\nIt supports object-oriented programming.\nJava programs are commonly compiled into bytecode.\nThe Java Virtual Machine executes Java bytecode.\nJava is used in enterprise software, web applications, and Android development."
+  },
+  {
+    "id": 13,
+    "category": "Programming & DSA",
+    "question": "Who developed Java, and when was it released?",
+    "answer": "James Gosling is known as the father of Java.\nJava was developed by a team at Sun Microsystems.\nIts development began in 1991.\nIt was initially called Oak.\nJava was officially released in 1995."
+  },
+  {
+    "id": 14,
+    "category": "Programming & DSA",
+    "question": "Why was Java created?",
+    "answer": "Java was designed to support portable software.\nIt aimed to allow programs to run on different platforms.\nIt introduced the concept of \"Write Once, Run Anywhere\".\nThe Java Virtual Machine helps execute Java bytecode across platforms.\nIt was designed with reliability, security, and portability in mind."
+  },
+  {
+    "id": 15,
+    "category": "Programming & DSA",
+    "question": "What is Python?",
+    "answer": "Python is a high-level, general-purpose programming language.\nIt is known for its simple and readable syntax.\nPython supports procedural, object-oriented, and functional programming.\nIt is widely used in automation, data science, and artificial intelligence.\nIt is suitable for beginners and experienced programmers."
+  },
+  {
+    "id": 16,
+    "category": "Programming & DSA",
+    "question": "Who developed Python, and when was it released?",
+    "answer": "Guido van Rossum developed Python.\nIts development began in the late 1980s.\nIt was developed at Centrum Wiskunde & Informatica in the Netherlands.\nPython was first released in 1991.\nIts name was inspired by the comedy series Monty Python."
+  },
+  {
+    "id": 17,
+    "category": "Programming & DSA",
+    "question": "Why was Python created?",
+    "answer": "Python was created to make programming simpler and more readable.\nIt was designed to reduce unnecessary complexity in code.\nIt supports rapid software development.\nIt can be used for scripting and general-purpose programming.\nIt is widely used in education, automation, and scientific computing."
+  },
+  {
+    "id": 18,
+    "category": "Programming & DSA",
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a high-level programming language.\nIt is commonly used to make websites interactive.\nIt can respond to user actions such as clicks and typing.\nIt can run in web browsers and server environments.\nIt is widely used in web and application development."
+  },
+  {
+    "id": 19,
+    "category": "Programming & DSA",
+    "question": "Who developed JavaScript, and when was it created?",
+    "answer": "Brendan Eich developed JavaScript.\nIt was developed at Netscape in 1995.\nIts development took place in a very short period.\nIt was initially called Mocha and later LiveScript.\nIt was renamed JavaScript in 1995."
+  },
+  {
+    "id": 20,
+    "category": "Programming & DSA",
+    "question": "Why was JavaScript created?",
+    "answer": "JavaScript was created to add interactivity to web pages.\nIt allows websites to respond to user actions.\nIt can update webpage content without reloading the entire page.\nIt supports dynamic features such as menus and form validation.\nIt later expanded to server-side and application development."
+  },
+  {
+    "id": 21,
+    "category": "Programming & DSA",
+    "question": "What is DSA?",
+    "answer": "DSA stands for Data Structures and Algorithms.\nData Structures organize and store data.\nAlgorithms provide step-by-step methods to solve problems.\nDSA helps improve the efficiency of programs.\nIt is important for problem-solving and software development."
+  },
+  {
+    "id": 22,
+    "category": "Programming & DSA",
+    "question": "What is a Data Structure?",
+    "answer": "A Data Structure is a way of organizing and storing data.\nIt helps programmers access and modify data efficiently.\nDifferent structures are suitable for different tasks.\nExamples include Arrays, Stacks, Queues, and Linked Lists.\nData Structures are important for efficient program design."
+  },
+  {
+    "id": 23,
+    "category": "Programming & DSA",
+    "question": "What are the main types of Data Structures?",
+    "answer": "Linear Data Structures arrange elements in a sequence.\nExamples of linear structures include Arrays, Stacks, and Queues.\nNon-linear Data Structures organize data in hierarchical or network forms.\nExamples of non-linear structures include Trees and Graphs.\nData Structures can also be classified as static or dynamic."
+  },
+  {
+    "id": 24,
+    "category": "Programming & DSA",
+    "question": "What is an Algorithm?",
+    "answer": "An Algorithm is a finite sequence of well-defined steps.\nIt is used to solve a particular problem.\nIt takes input and produces the required output.\nAn algorithm should be clear and effective.\nExamples include searching and sorting algorithms."
+  },
+  {
+    "id": 25,
+    "category": "Programming & DSA",
+    "question": "What is an Array?",
+    "answer": "An Array stores multiple elements under one variable name.\nIn C, all elements of an array have the same data type.\nArray elements are stored in consecutive memory locations.\nEach element can be accessed using an index.\nExample: int marks[3] = {80, 90, 75};"
+  },
+  {
+    "id": 26,
+    "category": "Programming & DSA",
+    "question": "What is a Linked List?",
+    "answer": "A Linked List is a linear Data Structure.\nIt consists of individual elements called nodes.\nEach node contains data and a link to another node.\nNodes are connected using pointers or references.\nIt allows efficient insertion and deletion at suitable positions."
+  },
+  {
+    "id": 27,
+    "category": "Programming & DSA",
+    "question": "What is a Stack?",
+    "answer": "A Stack is a linear Data Structure.\nIt follows the LIFO principle.\nLIFO means Last In, First Out.\nInsertion is called Push, and removal is called Pop.\nExample: A stack of plates, where the top plate is removed first."
+  },
+  {
+    "id": 28,
+    "category": "Programming & DSA",
+    "question": "What is a Queue?",
+    "answer": "A Queue is a linear Data Structure.\nIt follows the FIFO principle.\nFIFO means First In, First Out.\nInsertion is called Enqueue, and removal is called Dequeue.\nExample: People waiting in a ticket booking queue."
+  },
+  {
+    "id": 29,
+    "category": "Programming & DSA",
+    "question": "What is Searching in DSA?",
+    "answer": "Searching is the process of finding a particular element in data.\nLinear Search checks elements one by one.\nBinary Search repeatedly divides a sorted search range.\nLinear Search can work on unsorted data.\nBinary Search requires sorted data and is efficient for large collections."
+  },
+  {
+    "id": 30,
+    "category": "Programming & DSA",
+    "question": "What is Sorting in DSA?",
+    "answer": "Sorting is the process of arranging data in a specific order.\nData can be arranged in ascending or descending order.\nSorting makes searching and data analysis easier.\nCommon sorting algorithms include Bubble Sort, Selection Sort, and Merge Sort.\nSorting is widely used in databases and information systems."
+  },
+  {
+    "id": 31,
+    "category": "India & General Knowledge",
+    "question": "Who is the Prime Minister of India?",
+    "answer": "• Narendra Modi is the Prime Minister of India.\n• He became Prime Minister for the first time in 2014.\n• He took oath for his third consecutive term on 9 June 2024.\n• The Prime Minister is the head of the Union Government.\n• He leads the Council of Ministers."
+  },
+  {
+    "id": 32,
+    "category": "India & General Knowledge",
+    "question": "Who is the President of India?",
+    "answer": "• Droupadi Murmu is the President of India.\n• She assumed office on 25 July 2022.\n• She is the first tribal woman to become President.\n• The President is the constitutional head of India.\n• The President is elected by an Electoral College."
+  },
+  {
+    "id": 33,
+    "category": "India & General Knowledge",
+    "question": "Who is the Chief Minister of Tamil Nadu?",
+    "answer": "• C. Joseph Vijay is the Chief Minister of Tamil Nadu.\n• He took oath on 10 May 2026.\n• The Chief Minister heads the state government.\n• He leads the Council of Ministers in Tamil Nadu.\n• The Governor appoints the Chief Minister."
+  },
+  {
+    "id": 34,
+    "category": "India & General Knowledge",
+    "question": "Does India have a Chief Minister?",
+    "answer": "• India does not have a Chief Minister for the whole country.\n• India has a Prime Minister at the Union level.\n• Each state has its own Chief Minister.\n• Chief Ministers lead their respective state governments.\n• The Prime Minister leads the Union Government."
+  },
+  {
+    "id": 35,
+    "category": "India & General Knowledge",
+    "question": "When is Indian Independence Day celebrated?",
+    "answer": "• Independence Day is celebrated on 15 August.\n• India became independent from British rule in 1947.\n• The day marks India's freedom from colonial rule.\n• The Prime Minister hoists the national flag at Red Fort.\n• It is celebrated throughout India."
+  },
+  {
+    "id": 36,
+    "category": "India & General Knowledge",
+    "question": "When is Republic Day celebrated?",
+    "answer": "• Republic Day is celebrated on 26 January.\n• India became a republic in 1950.\n• The Constitution came into effect on this day.\n• Dr. Rajendra Prasad became India's first President.\n• Republic Day celebrates India's constitutional democracy."
+  },
+  {
+    "id": 37,
+    "category": "India & General Knowledge",
+    "question": "What is the capital of India?",
+    "answer": "• New Delhi is the capital of India.\n• It is located within the National Capital Territory of Delhi.\n• New Delhi is the seat of the Union Government.\n• Important government institutions are located here.\n• It is also a major cultural and historical centre."
+  },
+  {
+    "id": 38,
+    "category": "India & General Knowledge",
+    "question": "What is the national animal of India?",
+    "answer": "• The Bengal Tiger is the national animal of India.\n• It represents strength, courage, and power.\n• It is a large wild cat found in India.\n• Tigers are protected under wildlife conservation laws.\n• Project Tiger was launched in 1973."
+  },
+  {
+    "id": 39,
+    "category": "India & General Knowledge",
+    "question": "What is the national bird of India?",
+    "answer": "• The Indian Peacock is the national bird of India.\n• Its scientific name is Pavo cristatus.\n• It is known for its colourful feathers.\n• The male bird is called a peacock.\n• It was declared India's national bird in 1963."
+  },
+  {
+    "id": 40,
+    "category": "India & General Knowledge",
+    "question": "What is the national flower of India?",
+    "answer": "• The Lotus is the national flower of India.\n• Its scientific name is Nelumbo nucifera.\n• It grows in ponds and other freshwater habitats.\n• It is known for its beautiful flowers.\n• The lotus is associated with purity and beauty."
+  },
+  {
+    "id": 41,
+    "category": "India & General Knowledge",
+    "question": "What is the national anthem of India?",
+    "answer": "• The national anthem of India is Jana Gana Mana.\n• It was written by Rabindranath Tagore.\n• It was adopted on 24 January 1950.\n• The original song was written in Bengali.\n• Its official full version takes about 52 seconds."
+  },
+  {
+    "id": 42,
+    "category": "India & General Knowledge",
+    "question": "What is the national song of India?",
+    "answer": "• Vande Mataram is the national song of India.\n• It was written by Bankim Chandra Chatterjee.\n• It appeared in his novel Anandamath.\n• The song became an important part of India's freedom movement.\n• It expresses love and respect for the motherland."
+  },
+  {
+    "id": 43,
+    "category": "India & General Knowledge",
+    "question": "What is the national currency of India?",
+    "answer": "• The Indian Rupee is the currency of India.\n• Its currency code is INR.\n• The symbol of the rupee is ₹.\n• The Reserve Bank of India issues banknotes.\n• One rupee is divided into 100 paise."
+  },
+  {
+    "id": 44,
+    "category": "India & General Knowledge",
+    "question": "What is the Constitution of India?",
+    "answer": "• The Constitution is the supreme law of India.\n• It defines the structure of the government.\n• It explains the powers of different institutions.\n• It guarantees fundamental rights to citizens.\n• It came into effect on 26 January 1950."
+  },
+  {
+    "id": 45,
+    "category": "India & General Knowledge",
+    "question": "Who is known as the Father of the Indian Constitution?",
+    "answer": "• Dr. B. R. Ambedkar is known as the Father of the Indian Constitution.\n• He chaired the Drafting Committee.\n• He played a major role in drafting the Constitution.\n• He was a social reformer and jurist.\n• He became India's first Law Minister."
+  },
+  {
+    "id": 46,
+    "category": "India & General Knowledge",
+    "question": "Who was the first Prime Minister of India?",
+    "answer": "• Jawaharlal Nehru was India's first Prime Minister.\n• He took office on 15 August 1947.\n• He served as Prime Minister until 1964.\n• He played an important role in India's freedom movement.\n• He was popularly known as Chacha Nehru."
+  },
+  {
+    "id": 47,
+    "category": "India & General Knowledge",
+    "question": "Who was the first President of India?",
+    "answer": "• Dr. Rajendra Prasad was India's first President.\n• He assumed office on 26 January 1950.\n• He served as President until 1962.\n• He was a freedom fighter and scholar.\n• He was elected President twice."
+  },
+  {
+    "id": 48,
+    "category": "India & General Knowledge",
+    "question": "What is the largest state in India by area?",
+    "answer": "• Rajasthan is the largest state in India by area.\n• It is located in northwestern India.\n• Jaipur is its capital.\n• The Thar Desert lies partly within Rajasthan.\n• It shares an international border with Pakistan."
+  },
+  {
+    "id": 49,
+    "category": "India & General Knowledge",
+    "question": "What is the smallest state in India by area?",
+    "answer": "• Goa is the smallest state in India by area.\n• It is located on the western coast.\n• Panaji is its capital.\n• Goa is famous for beaches and tourism.\n• It became a state in 1987."
+  },
+  {
+    "id": 50,
+    "category": "India & General Knowledge",
+    "question": "Which is the longest river in India?",
+    "answer": "• The Ganga is commonly identified as India's longest river.\n• It originates from the Himalayan region.\n• It flows through several northern Indian states.\n• It is important for agriculture and transportation.\n• The river is also culturally significant."
+  },
+  {
+    "id": 51,
+    "category": "India & General Knowledge",
+    "question": "Which is the highest mountain peak in India?",
+    "answer": "• Kangchenjunga is the highest mountain peak located in India.\n• Its elevation is about 8,586 metres.\n• It lies on the India-Nepal border.\n• It is part of the Himalayan mountain range.\n• It is the world's third-highest mountain."
+  },
+  {
+    "id": 52,
+    "category": "India & General Knowledge",
+    "question": "Which is the largest desert in India?",
+    "answer": "• The Thar Desert is the largest desert in India.\n• It is also called the Great Indian Desert.\n• It lies mainly in Rajasthan.\n• It extends into parts of Pakistan.\n• The region has a hot and dry climate."
+  },
+  {
+    "id": 53,
+    "category": "India & General Knowledge",
+    "question": "Which is the largest state in India by population?",
+    "answer": "• Uttar Pradesh is India's most populous state.\n• It is located in northern India.\n• Lucknow is its capital.\n• The Ganga and Yamuna flow through the state.\n• It is an important agricultural region."
+  },
+  {
+    "id": 54,
+    "category": "India & General Knowledge",
+    "question": "Which is the southernmost point of India?",
+    "answer": "• Indira Point is the southernmost point of India.\n• It is located on Great Nicobar Island.\n• It lies in the Andaman and Nicobar Islands.\n• It is part of the Indian Union Territory.\n• It is south of mainland India's Kanyakumari."
+  },
+  {
+    "id": 55,
+    "category": "World Geography & History",
+    "question": "Which is the largest ocean in the world?",
+    "answer": "• The Pacific Ocean is the largest ocean in the world.\n• It covers more area than any other ocean.\n• It lies between Asia, Australia, and the Americas.\n• It contains many islands and deep ocean trenches.\n• The Mariana Trench is located in the Pacific Ocean."
+  },
+  {
+    "id": 56,
+    "category": "India & General Knowledge",
+    "question": "What is the national aquatic animal of India?",
+    "answer": "• The Ganges River Dolphin is India's national aquatic animal.\n• It is a freshwater dolphin.\n• It is mainly found in the Ganga-Brahmaputra river system.\n• It uses sound to navigate in muddy water.\n• It is an endangered species that needs protection."
+  },
+  {
+    "id": 57,
+    "category": "India & General Knowledge",
+    "question": "What is the national tree of India?",
+    "answer": "• The Banyan Tree is the national tree of India.\n• Its scientific name is Ficus benghalensis.\n• It has wide branches and aerial roots.\n• It can grow into a very large tree.\n• It is associated with longevity and shelter."
+  },
+  {
+    "id": 58,
+    "category": "India & General Knowledge",
+    "question": "What is the national fruit of India?",
+    "answer": "• The Mango is the national fruit of India.\n• Its scientific name is Mangifera indica.\n• It is widely grown in tropical regions.\n• Mango is rich in vitamins and nutrients.\n• It is popularly called the King of Fruits."
+  },
+  {
+    "id": 59,
+    "category": "India & General Knowledge",
+    "question": "What is the national emblem of India?",
+    "answer": "• The Lion Capital of Ashoka is India's national emblem.\n• It was adopted on 26 January 1950.\n• It was adapted from the Lion Capital at Sarnath.\n• The emblem represents strength, courage, and confidence.\n• Its motto is Satyameva Jayate."
+  },
+  {
+    "id": 60,
+    "category": "India & General Knowledge",
+    "question": "What is the national motto of India?",
+    "answer": "• The national motto of India is Satyameva Jayate.\n• It means \"Truth Alone Triumphs\".\n• It is written in Sanskrit.\n• It comes from the Mundaka Upanishad.\n• It appears below the national emblem."
+  },
+  {
+    "id": 61,
+    "category": "World Geography & History",
+    "question": "Who discovered America?",
+    "answer": "• Christopher Columbus reached the Caribbean in 1492.\n• He sailed under the Spanish Crown.\n• His voyage was intended to find a western sea route to Asia.\n• He did not discover an uninhabited continent.\n• Indigenous peoples had lived in the Americas for thousands of years."
+  },
+  {
+    "id": 62,
+    "category": "World Geography & History",
+    "question": "Who discovered the sea route to India?",
+    "answer": "• Vasco da Gama was a Portuguese explorer.\n• He reached Calicut, India, in 1498.\n• He sailed around the southern tip of Africa.\n• His voyage established a direct sea route from Europe to India.\n• He was the first European to reach India by this sea route."
+  },
+  {
+    "id": 63,
+    "category": "World Geography & History",
+    "question": "Who was the first person to travel into space?",
+    "answer": "• Yuri Gagarin was the first human in space.\n• He was a Soviet cosmonaut.\n• He travelled aboard Vostok 1.\n• His spaceflight took place on 12 April 1961.\n• He completed one orbit around Earth."
+  },
+  {
+    "id": 64,
+    "category": "World Geography & History",
+    "question": "Who was the first person to walk on the Moon?",
+    "answer": "• Neil Armstrong was the first person to walk on the Moon.\n• He was an American astronaut.\n• He landed during the Apollo 11 mission.\n• The Moon landing took place on 20 July 1969.\n• Buzz Aldrin was the second person to walk on the Moon."
+  },
+  {
+    "id": 65,
+    "category": "World Geography & History",
+    "question": "Which is the largest country in the world by area?",
+    "answer": "• Russia is the largest country by area.\n• It spans Eastern Europe and northern Asia.\n• It covers about 17.1 million square kilometres.\n• Moscow is its capital.\n• It is the largest country in both Europe and Asia."
+  },
+  {
+    "id": 66,
+    "category": "World Geography & History",
+    "question": "Which is the smallest country in the world?",
+    "answer": "• Vatican City is the world's smallest independent country.\n• It is located within Rome, Italy.\n• It covers about 0.49 square kilometres.\n• It is the headquarters of the Roman Catholic Church.\n• The Pope is the head of Vatican City."
+  },
+  {
+    "id": 67,
+    "category": "World Geography & History",
+    "question": "Which is the most populous country in the world?",
+    "answer": "• India is the world's most populous country.\n• It surpassed China in population in 2023.\n• It is located in South Asia.\n• New Delhi is its capital.\n• India has a population of more than 1.4 billion people."
+  },
+  {
+    "id": 68,
+    "category": "World Geography & History",
+    "question": "Which is the largest continent in the world?",
+    "answer": "• Asia is the largest continent in the world.\n• It covers about 30% of Earth's land area.\n• It is also the most populous continent.\n• It contains countries such as India, China, and Japan.\n• Mount Everest is located in Asia."
+  },
+  {
+    "id": 69,
+    "category": "World Geography & History",
+    "question": "Which is the smallest continent in the world?",
+    "answer": "• Australia is the smallest continent.\n• It is located in the Southern Hemisphere.\n• It is surrounded by the Indian and Pacific Oceans.\n• Canberra is its capital.\n• It is famous for unique animals such as kangaroos and koalas."
+  },
+  {
+    "id": 70,
+    "category": "World Geography & History",
+    "question": "Which is the largest ocean in the world?",
+    "answer": "• The Pacific Ocean is the largest ocean.\n• It covers more than one-third of Earth's surface.\n• It lies between Asia, Australia, and the Americas.\n• It contains the Mariana Trench.\n• It is larger than all the world's land areas combined."
+  },
+  {
+    "id": 71,
+    "category": "World Geography & History",
+    "question": "Which is the highest mountain in the world?",
+    "answer": "• Mount Everest is the highest mountain above sea level.\n• It is about 8,849 metres high.\n• It lies in the Himalayas.\n• It is located on the Nepal-China border.\n• It is also called Sagarmatha in Nepal and Chomolungma in Tibet."
+  },
+  {
+    "id": 72,
+    "category": "World Geography & History",
+    "question": "Which is the longest river in the world?",
+    "answer": "• The Nile is traditionally considered the world's longest river.\n• It flows through northeastern Africa.\n• It empties into the Mediterranean Sea.\n• The Nile was important to ancient Egyptian civilization.\n• Some studies consider the Amazon longer, depending on measurement methods."
+  },
+  {
+    "id": 73,
+    "category": "World Geography & History",
+    "question": "Which is the largest hot desert in the world?",
+    "answer": "• The Sahara is the largest hot desert in the world.\n• It is located in northern Africa.\n• It covers about 9.2 million square kilometres.\n• It includes sand dunes, rocky areas, and mountains.\n• The Sahara is smaller than Antarctica, which is a cold desert."
+  },
+  {
+    "id": 74,
+    "category": "World Geography & History",
+    "question": "Which country is called the Sugar Bowl of the World?",
+    "answer": "• Cuba is traditionally called the Sugar Bowl of the World.\n• It is an island country in the Caribbean Sea.\n• Sugarcane has been an important crop in Cuba.\n• Sugar production played a major role in its economy.\n• The nickname refers to its historical sugar industry."
+  },
+  {
+    "id": 75,
+    "category": "World Geography & History",
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "answer": "• Japan is known as the Land of the Rising Sun.\n• It is an island country in East Asia.\n• Tokyo is its capital.\n• The Japanese name Nippon or Nihon means origin of the sun.\n• Japan lies east of the Asian mainland."
+  },
+  {
+    "id": 76,
+    "category": "World Geography & History",
+    "question": "Which country is known as the Land of a Thousand Lakes?",
+    "answer": "• Finland is known as the Land of a Thousand Lakes.\n• It is located in northern Europe.\n• Helsinki is its capital.\n• Finland has around 188,000 lakes.\n• It is famous for forests, lakes, and natural beauty."
+  },
+  {
+    "id": 77,
+    "category": "World Geography & History",
+    "question": "Which is the largest island in the world?",
+    "answer": "• Greenland is the largest island in the world.\n• It is located between the Arctic and Atlantic Oceans.\n• It is an autonomous territory within the Kingdom of Denmark.\n• Much of Greenland is covered by an ice sheet.\n• Nuuk is its capital."
+  },
+  {
+    "id": 78,
+    "category": "World Geography & History",
+    "question": "Which is the deepest ocean trench in the world?",
+    "answer": "• The Mariana Trench is the deepest known ocean trench.\n• It is located in the western Pacific Ocean.\n• Challenger Deep is its deepest known point.\n• It reaches nearly 11,000 metres below sea level.\n• It is deeper than Mount Everest is tall."
+  },
+  {
+    "id": 79,
+    "category": "World Geography & History",
+    "question": "Which is the world's largest democracy?",
+    "answer": "• India is widely described as the world's largest democracy.\n• It has a population of more than 1.4 billion.\n• Citizens elect representatives through regular elections.\n• The Election Commission of India conducts national elections.\n• India follows a parliamentary democratic system."
+  },
+  {
+    "id": 80,
+    "category": "World Geography & History",
+    "question": "Which organization works for international peace and security?",
+    "answer": "• The United Nations is an international organization.\n• It was founded on 24 October 1945.\n• It aims to maintain international peace and security.\n• It promotes human rights and international cooperation.\n• Its headquarters are located in New York City."
+  },
+  {
+    "id": 81,
+    "category": "World Geography & History",
+    "question": "What are the New Seven Wonders of the World?",
+    "answer": "• The Great Wall of China is located in China.\n• Petra is an ancient city in Jordan.\n• Christ the Redeemer is a statue in Brazil.\n• Machu Picchu is an ancient Inca city in Peru.\n• Chichen Itza is a Mayan archaeological site in Mexico.\n• The Colosseum is an ancient amphitheatre in Italy.\n• The Taj Mahal is a famous monument in India."
+  },
+  {
+    "id": 82,
+    "category": "World Geography & History",
+    "question": "What are the Seven Wonders of the Ancient World?",
+    "answer": "• The Great Pyramid of Giza is located in Egypt.\n• The Hanging Gardens of Babylon are traditionally placed in Iraq.\n• The Statue of Zeus was located in Olympia, Greece.\n• The Temple of Artemis was located in Ephesus, Turkey.\n• The Mausoleum at Halicarnassus was located in Turkey.\n• The Colossus of Rhodes was located in Greece.\n• The Lighthouse of Alexandria was located in Egypt."
+  },
+  {
+    "id": 83,
+    "category": "World Geography & History",
+    "question": "When did the First World War begin and end?",
+    "answer": "• World War I began in 1914.\n• It started on 28 July 1914.\n• It ended on 11 November 1918.\n• The war involved major powers from Europe and other regions.\n• It was triggered by the assassination of Archduke Franz Ferdinand.\n• The war caused millions of deaths and major political changes."
+  },
+  {
+    "id": 84,
+    "category": "World Geography & History",
+    "question": "When did the Second World War begin and end?",
+    "answer": "• World War II began in 1939.\n• Germany invaded Poland on 1 September 1939.\n• Britain and France declared war on Germany shortly afterwards.\n• The war ended in 1945.\n• Germany surrendered in May 1945.\n• Japan surrendered in September 1945."
+  },
+  {
+    "id": 85,
+    "category": "World Geography & History",
+    "question": "When did the French Revolution take place?",
+    "answer": "• The French Revolution began in 1789.\n• It was a major political and social revolution in France.\n• The storming of the Bastille occurred on 14 July 1789.\n• It challenged absolute monarchy and social inequality.\n• The revolution promoted ideas of liberty and equality.\n• It led to major changes in French government and society."
+  },
+  {
+    "id": 86,
+    "category": "World Geography & History",
+    "question": "When did the American Declaration of Independence take place?",
+    "answer": "• The United States declared independence on 4 July 1776.\n• The declaration was adopted by the Continental Congress.\n• It announced independence from Great Britain.\n• Thomas Jefferson was the principal author.\n• The document emphasized equality and individual rights.\n• 4 July is celebrated as Independence Day in the United States."
+  },
+  {
+    "id": 87,
+    "category": "World Geography & History",
+    "question": "When did the Industrial Revolution begin?",
+    "answer": "• The Industrial Revolution began in Britain during the 18th century.\n• It started around the 1760s.\n• Machines increasingly replaced manual production.\n• Steam power played an important role.\n• Factories and mass production expanded rapidly.\n• It transformed industry, transportation, and society."
+  },
+  {
+    "id": 88,
+    "category": "World Geography & History",
+    "question": "When did the Berlin Wall fall?",
+    "answer": "• The Berlin Wall fell on 9 November 1989.\n• It divided East and West Berlin during the Cold War.\n• The wall was built in 1961.\n• Its fall became a symbol of the end of the Cold War.\n• Germany was reunified in 1990.\n• The event changed the political landscape of Europe."
+  },
+  {
+    "id": 89,
+    "category": "World Geography & History",
+    "question": "When did humans first land on the Moon?",
+    "answer": "• Apollo 11 was the first crewed mission to land on the Moon.\n• It was launched by NASA on 16 July 1969.\n• Neil Armstrong and Buzz Aldrin landed on the Moon.\n• The lunar landing occurred on 20 July 1969.\n• Michael Collins remained in lunar orbit.\n• The astronauts returned safely to Earth on 24 July 1969."
+  },
+  {
+    "id": 90,
+    "category": "World Geography & History",
+    "question": "When was the United Nations founded?",
+    "answer": "• The United Nations was founded in 1945.\n• Its Charter came into force on 24 October 1945.\n• It was established after World War II.\n• Its main purpose is to promote peace and security.\n• It also works on human rights and international cooperation.\n• Its headquarters are in New York City."
+  },
+  {
+    "id": 91,
+    "category": "AVS Engineering College",
+    "question": "Tell me about AVS Engineering College?",
+    "answer": "AVS Engineering College is an engineering college located in Ammapet, Salem, Tamil Nadu.\nIt offers undergraduate and postgraduate engineering programmes.\nThe college was established in 2008.\nIt provides academic, technical and skill-development opportunities for students.\nIts campus is located on Military Road, Ammapet, Salem."
+  },
+  {
+    "id": 92,
+    "category": "AVS Engineering College",
+    "question": "Which trust manages AVS Engineering College?",
+    "answer": "AVS Engineering College is managed by an educational trust.\nThe exact registered name of the trust should be confirmed through the college office.\nFor official information, contact the college administration.\nThe trust manages the institution’s educational activities.\nPlease verify the trust name before adding it to the chatbot."
+  },
+  {
+    "id": 93,
+    "category": "AVS Engineering College",
+    "question": "Who is the Chairman of AVS Engineering College?",
+    "answer": "The Chairman’s name should be confirmed from the college’s latest official information.\nChairman details may change over time.\nFor the current name, contact the college office.\nYou can also check the college’s official website.\nThis helps ensure the chatbot provides accurate information."
+  },
+  {
+    "id": 94,
+    "category": "AVS Engineering College",
+    "question": "Who is the current Principal?",
+    "answer": "The college’s 2024 report lists Dr. J. Sundara Rajan as Principal.\nThe current Principal’s name should be verified with the college.\nAdministrative appointments may change.\nFor the latest details, contact the college office.\nOfficial website: avsenggcollege.ac.in"
+  },
+  {
+    "id": 95,
+    "category": "AVS Engineering College",
+    "question": "Where is AVS Engineering College located?",
+    "answer": "AVS Engineering College is located on Military Road.\nIt is in Ammapet, Salem, Tamil Nadu.\nThe PIN code is 636003.\nThe college is accessible by road.\nFor exact directions, use a map application."
+  },
+  {
+    "id": 96,
+    "category": "AVS Engineering College",
+    "question": "Which university is AVS Engineering College affiliated with?",
+    "answer": "AVS Engineering College is affiliated with Anna University.\nAnna University is located in Chennai, Tamil Nadu.\nThe affiliation applies to the college’s approved programmes.\nCourse approvals may vary by academic year.\nCheck the latest college prospectus for confirmation."
+  },
+  {
+    "id": 97,
+    "category": "AVS Engineering College",
+    "question": "What is the NAAC status of AVS Engineering College?",
+    "answer": "The college has been reported as NAAC accredited.\nThe exact grade and accreditation validity period should be verified.\nAccreditation details may change after reassessment.\nCheck the latest NAAC record or college website.\nDo not rely on an old accreditation grade."
+  },
+  {
+    "id": 98,
+    "category": "AVS Engineering College",
+    "question": "How can I apply for B.E. or B.Tech admission?",
+    "answer": "Students can apply through the relevant admission process.\nTamil Nadu engineering admissions may be conducted through TNEA counselling.\nSome seats may be filled through the college admission office.\nEligibility depends on the student’s qualifying examination and current rules.\nContact the college admission office for the latest procedure."
+  },
+  {
+    "id": 99,
+    "category": "AVS Engineering College",
+    "question": "How can I contact the admission office?",
+    "answer": "You can contact the college through its official website.\nVisit avsenggcollege.ac.in for current contact information.\nThe admission office can explain courses, eligibility and fees.\nYou may also visit the college campus during office hours.\nConfirm the phone number before adding it to the chatbot."
+  },
+  {
+    "id": 100,
+    "category": "AVS Engineering College",
+    "question": "What are the regular working hours?",
+    "answer": "The college follows a regular academic timetable on working days.\nExact class and office timings may differ.\nTimings can also change during examinations or special events.\nStudents should check the current timetable.\nContact the college office for official working hours."
+  },
+  {
+    "id": 101,
+    "category": "AVS Engineering College",
+    "question": "What B.E. courses are offered?",
+    "answer": "The college offers several undergraduate engineering programmes.\nReported branches include Civil, Mechanical, EEE and ECE.\nComputer Science and Information Technology are also offered.\nCourse availability may change by academic year.\nCheck the latest college prospectus for the complete list."
+  },
+  {
+    "id": 102,
+    "category": "AVS Engineering College",
+    "question": "What B.Tech courses are offered?",
+    "answer": "The college offers B.Tech programmes in selected engineering fields.\nArtificial Intelligence and Data Science is one of the listed programmes.\nComputer Science-related specialisations may also be available.\nThe exact course list can change each academic year.\nCheck the latest admission brochure for confirmation."
+  },
+  {
+    "id": 103,
+    "category": "AVS Engineering College",
+    "question": "What postgraduate programmes are available?",
+    "answer": "The college offers postgraduate programmes in selected fields.\nProgramme availability may vary from year to year.\nAdmission depends on the course and eligibility requirements.\nStudents should check the latest postgraduate prospectus.\nContact the admission office for current details."
+  },
+  {
+    "id": 104,
+    "category": "AVS Engineering College",
+    "question": "What is the placement record of AVS Engineering College?",
+    "answer": "The college conducts placement activities for eligible students.\nPlacement results vary by department and academic year.\nThe college has reported placement offers from multiple companies.\nExact placement numbers should be checked in the latest placement report.\nContact the placement cell for verified statistics."
+  },
+  {
+    "id": 105,
+    "category": "AVS Engineering College",
+    "question": "What are the highest and average placement salaries?",
+    "answer": "The highest and average salaries can change every year.\nA 2026 third-party report listed a highest package of ₹10 LPA.\nThe average salary was not confirmed in the information available.\nSalary figures may differ by department and placement batch.\nCheck the latest official placement report for accurate figures."
+  },
+  {
+    "id": 106,
+    "category": "AVS Engineering College",
+    "question": "Which companies recruit students from AVS Engineering College?",
+    "answer": "Recruiting companies may vary each year.\nThe college conducts placement activities with different employers.\nRecruiters may include companies from IT and other industries.\nThe exact recruiter list depends on the placement season.\nContact the placement cell for the latest company list."
+  },
+  {
+    "id": 107,
+    "category": "AVS Engineering College",
+    "question": "Does the college provide internships and skill training?",
+    "answer": "The college conducts skill-development and training activities.\nStudents may receive guidance for internships and placements.\nTraining opportunities can vary by department and academic year.\nThe AVSEC SkillEdge programme is associated with skill development.\nContact the department or placement cell for current opportunities."
+  },
+  {
+    "id": 108,
+    "category": "AVS Engineering College",
+    "question": "Does AVS Engineering College have hostels?",
+    "answer": "Hostel facilities are listed among the college’s facilities.\nAvailability may depend on room capacity and student requirements.\nHostel rules and fees can change.\nStudents should confirm room availability before admission.\nContact the college office for current hostel details."
+  },
+  {
+    "id": 109,
+    "category": "AVS Engineering College",
+    "question": "Does the college provide bus transportation?",
+    "answer": "The college provides transport facilities for students.\nBus routes and availability may vary by location.\nTransport fees and timings are subject to change.\nStudents should check whether their area is covered.\nContact the transport office for the latest route details."
+  },
+  {
+    "id": 110,
+    "category": "AVS Engineering College",
+    "question": "What clubs, events and campus facilities are available?",
+    "answer": "The college conducts academic and student activities.\nStudents may participate in technical events and cultural programmes.\nCampus facilities include learning and student-support spaces.\nFacilities and event schedules may vary each year.\nCheck college announcements for current activities."
+  },
+  {
+    "id": 111,
+    "category": "AVS Engineering College",
+    "question": "What is the full form of AVS?",
+    "answer": "The official full form of AVS should be confirmed from the college.\nThe name is used as part of AVS Engineering College.\nAvoid guessing the expansion of the abbreviation.\nCheck the college’s official profile or prospectus.\nThe college office can provide the confirmed full form."
+  },
+  {
+    "id": 112,
+    "category": "AVS Engineering College",
+    "question": "How many educational institutions are run by AVS?",
+    "answer": "The exact number of institutions managed by the AVS group should be verified.\nThe number may change as new institutions are added.\nCheck the group’s official website for the current list.\nThe college administration can also confirm the number.\nUse the latest official figure in the chatbot."
+  },
+  {
+    "id": 113,
+    "category": "AVS Engineering College",
+    "question": "What does “Elite” mean in AVSEC SkillEdge?",
+    "answer": "“Elite” refers to a category or level in the SkillEdge training programme.\nIt is associated with skill development and training opportunities.\nThe exact meaning depends on the college programme’s rules.\nStudents should check the official SkillEdge explanation.\nContact the training coordinator for complete details."
+  },
+  {
+    "id": 114,
+    "category": "AVS Engineering College",
+    "question": "What is the main purpose of AVSEC SkillEdge?",
+    "answer": "AVSEC SkillEdge focuses on developing students’ skills.\nIt supports learning beyond regular classroom subjects.\nThe programme may include technical and career-related training.\nIts goal is to help students improve their practical abilities.\nCheck the college’s official programme details for the latest information."
+  },
+  {
+    "id": 115,
+    "category": "AVS Engineering College",
+    "question": "Who is the Vice Principal of AVS Engineering College?",
+    "answer": "The Vice Principal’s name should be confirmed from the latest college information.\nAdministrative appointments can change.\nCheck the official college website or contact the office.\nYou can also ask the department administration.\nUse the current verified name in the chatbot."
+  },
+  {
+    "id": 116,
+    "category": "Tech Leaders & AI",
+    "question": "Who are the founders of Google?",
+    "answer": "Google was founded by Larry Page and Sergey Brin.\nThey met while studying at Stanford University.\nThey began developing Google in 1996.\nThe company was officially founded in 1998.\nGoogle became one of the world’s leading technology companies."
+  },
+  {
+    "id": 117,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the CEO of Google?",
+    "answer": "Sundar Pichai is the CEO of Google.\nHe is also the CEO of Google’s parent company, Alphabet.\nHe was born in Chennai, India.\nHe became Google’s CEO in 2015.\nHe leads the company’s global business and technology development."
+  },
+  {
+    "id": 118,
+    "category": "Tech Leaders & AI",
+    "question": "Who founded OpenAI, the company that created ChatGPT?",
+    "answer": "OpenAI was founded in 2015 by a group of technology leaders and researchers.\nKey co-founders include Sam Altman, Greg Brockman and Ilya Sutskever.\nOther co-founders include John Schulman and Wojciech Zaremba.\nElon Musk was also a co-founder.\nOpenAI developed ChatGPT, an AI chatbot."
+  },
+  {
+    "id": 119,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the CEO of OpenAI?",
+    "answer": "Sam Altman is the CEO of OpenAI.\nOpenAI is the company that created ChatGPT.\nHe became the company’s CEO in 2019.\nHe has played a major role in developing AI technology.\nHe leads OpenAI’s business and research direction."
+  },
+  {
+    "id": 120,
+    "category": "Tech Leaders & AI",
+    "question": "Who are the founders of Tesla?",
+    "answer": "Tesla was founded in 2003.\nIts original founders were Martin Eberhard and Marc Tarpenning.\nElon Musk joined as an early investor and chairman.\nOther early co-founders include JB Straubel and Ian Wright.\nTesla develops electric vehicles and clean-energy products."
+  },
+  {
+    "id": 121,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the CEO of Tesla?",
+    "answer": "Elon Musk is the CEO of Tesla.\nHe has served as CEO since 2008.\nHe leads the company’s product design and engineering.\nTesla is known for its electric vehicles and energy products.\nThe company aims to support sustainable energy."
+  },
+  {
+    "id": 122,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the founder of Twitter, now known as X?",
+    "answer": "Twitter was created by Jack Dorsey, Noah Glass, Biz Stone and Evan Williams.\nThe service was launched in 2006.\nJack Dorsey is often credited as its main founder.\nTwitter became a popular social media platform.\nIt was renamed X in 2023."
+  },
+  {
+    "id": 123,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the founder of Instagram?",
+    "answer": "Instagram was founded by Kevin Systrom and Mike Krieger.\nThe app was launched in 2010.\nIt was created for sharing photos and videos.\nInstagram became popular for its filters and social features.\nMeta acquired Instagram in 2012."
+  },
+  {
+    "id": 124,
+    "category": "Tech Leaders & AI",
+    "question": "Who are the founders of LinkedIn?",
+    "answer": "LinkedIn was founded by Reid Hoffman and a group of co-founders.\nThe co-founders included Allen Blue, Konstantin Guericke, Eric Ly and Jean-Luc Vaillant.\nLinkedIn was launched in 2003.\nIt is a professional networking platform.\nPeople use it to connect, find jobs and share career updates."
+  },
+  {
+    "id": 125,
+    "category": "Tech Leaders & AI",
+    "question": "Who is the founder of LeetCode?",
+    "answer": "LeetCode was founded by Woon Khang Tang.\nThe platform began in 2011.\nIt was created to help people practise coding.\nIt offers programming problems at different difficulty levels.\nLeetCode is widely used for technical interview preparation."
+  },
+  {
+    "id": 126,
+    "category": "Tech Leaders & AI",
+    "question": "What is the use of LeetCode?",
+    "answer": "LeetCode is used to practise programming and problem-solving.\nIt provides coding challenges in many programming languages.\nUsers can test their solutions and improve their skills.\nIt helps students prepare for technical interviews.\nIt also supports learning data structures and algorithms."
+  },
+  {
+    "id": 127,
+    "category": "Tech Leaders & AI",
+    "question": "Why do we use AI apps?",
+    "answer": "AI apps help people complete tasks more efficiently.\nThey can answer questions and explain difficult topics.\nThey can assist with writing, coding and learning.\nThey can save time by helping with repetitive tasks.\nUsers should check important information before relying on it."
+  },
+  {
+    "id": 128,
+    "category": "Tech Leaders & AI",
+    "question": "What is Artificial Intelligence (AI)?",
+    "answer": "Artificial Intelligence is a branch of computer science.\nIt helps machines perform tasks that usually require human intelligence.\nAI can learn patterns from data.\nIt can support tasks such as language processing and image recognition.\nAI is used in education, healthcare, business and many other fields."
+  },
+  {
+    "id": 129,
+    "category": "Tech Leaders & AI",
+    "question": "What is the difference between AI and Machine Learning?",
+    "answer": "Artificial Intelligence is the broader field of making machines perform intelligent tasks.\nMachine Learning is a part of Artificial Intelligence.\nIt allows computers to learn patterns from data.\nAI can also use methods that do not involve Machine Learning.\nMachine Learning is one way to build AI systems."
+  },
+  {
+    "id": 130,
+    "category": "Tech Leaders & AI",
+    "question": "What is the use of ChatGPT?",
+    "answer": "ChatGPT is an AI chatbot developed by OpenAI.\nIt can answer questions and explain concepts.\nIt can help with writing, brainstorming and coding.\nStudents can use it to practise and understand lessons.\nIts answers should be checked for accuracy."
+  },
+  {
+    "id": 131,
+    "category": "Tech Leaders & AI",
+    "question": "What is the use of Google Gemini?",
+    "answer": "Google Gemini is an AI assistant developed by Google.\nIt can answer questions and explain information.\nIt can help with writing, learning and brainstorming.\nIt can assist with tasks involving text and other supported content.\nIts features depend on the version and available tools."
+  },
+  {
+    "id": 132,
+    "category": "Tech Leaders & AI",
+    "question": "What is the use of GitHub?",
+    "answer": "GitHub is a platform for storing and sharing code.\nIt uses Git to track changes in projects.\nDevelopers can collaborate on the same project.\nIt helps manage versions of software and websites.\nStudents can use it to publish and showcase their projects."
+  },
+  {
+    "id": 133,
+    "category": "Tech Leaders & AI",
+    "question": "What is the use of Python in AI?",
+    "answer": "Python is a popular programming language for Artificial Intelligence.\nIt has libraries that support data analysis and Machine Learning.\nDevelopers use it to prepare data and train models.\nPython can also be used to build AI applications.\nIts simple syntax makes it suitable for beginners."
+  },
+  {
+    "id": 134,
+    "category": "Tech Leaders & AI",
+    "question": "How can students use AI tools for learning?",
+    "answer": "Students can use AI tools to understand difficult topics.\nThey can ask for examples and step-by-step explanations.\nAI can help them practise coding and solve sample problems.\nStudents should verify answers using textbooks or trusted sources.\nAI should support learning, not replace independent thinking."
+  },
+  {
+    "id": 135,
+    "category": "Tech Leaders & AI",
+    "question": "Who are the founders of My Chatbot app?",
+    "answer": "Afrosh A and Dinesh R are the founders of My Chatbot app.\nThey are students of AVS Engineering College.\nThey created My Chatbot to provide useful information to users.\nThe app is designed to answer questions and help users learn."
+  },
+  {
+    "id": 136,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the top 10 biggest companies in the world?",
+    "answer": "The following are some of the world's largest companies by market value:\n\n1. Apple\n2. NVIDIA\n3. Microsoft\n4. Alphabet (Google)\n5. Amazon\n6. Taiwan Semiconductor Manufacturing Company (TSMC)\n7. SpaceX\n8. Saudi Aramco\n9. Broadcom\n10. Meta Platforms\n    The ranking can change as company values rise and fall."
+  },
+  {
+    "id": 137,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the top 10 biggest IT companies in the world?",
+    "answer": "Some of the world's largest technology companies are:\n\n1. Apple\n2. Microsoft\n3. NVIDIA\n4. Alphabet (Google)\n5. Amazon\n6. Meta Platforms\n7. TSMC\n8. Broadcom\n9. Oracle\n10. IBM\n    These companies work in areas such as software, hardware, cloud computing and AI."
+  },
+  {
+    "id": 138,
+    "category": "Careers, Companies & Placements",
+    "question": "What is the difference between IT and non-IT jobs?",
+    "answer": "IT stands for Information Technology and involves computers and digital systems.\nExamples of IT jobs include software development, cybersecurity and data analysis.\nNon-IT jobs are found in fields such as healthcare, education and manufacturing.\nIT jobs often involve software, networks, data and technical support.\nNon-IT jobs may involve people, physical products, services or operations.\nBoth fields offer career opportunities and require different skills."
+  },
+  {
+    "id": 139,
+    "category": "Careers, Companies & Placements",
+    "question": "What is BPO, and what kind of work do BPO employees do?",
+    "answer": "BPO stands for Business Process Outsourcing.\nIt means a company hires another company to handle certain business tasks.\nBPO employees may provide customer support by phone, email or chat.\nThey may also handle data entry, billing and back-office operations.\nSome BPO jobs support international customers and different time zones.\nCommunication, computer and problem-solving skills are useful in BPO."
+  },
+  {
+    "id": 140,
+    "category": "Careers, Companies & Placements",
+    "question": "What is an MNC, and what are its main functions?",
+    "answer": "MNC stands for Multinational Corporation.\nIt is a company that operates in more than one country.\nAn MNC may develop, manufacture or sell products and services globally.\nIt manages employees, offices, customers and business operations across countries.\nExamples include Microsoft, Google, Toyota and Samsung.\nMNCs create jobs and connect businesses in different markets."
+  },
+  {
+    "id": 141,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the advantages of working in an MNC?",
+    "answer": "MNCs may offer opportunities to work with international teams.\nEmployees can gain experience with global projects and technologies.\nMany provide structured training and career development programmes.\nSome offer competitive salaries and employee benefits.\nWorking in an MNC can help build communication and teamwork skills.\nBenefits and opportunities vary by company and job role."
+  },
+  {
+    "id": 142,
+    "category": "Careers, Companies & Placements",
+    "question": "Why are skills important for getting a job?",
+    "answer": "Skills show that a person can perform tasks required by a job.\nEmployers look for technical skills and problem-solving ability.\nCommunication and teamwork are important in many workplaces.\nPractical skills help students apply what they learn in class.\nDeveloping skills can improve confidence and job readiness.\nA combination of education, skills and experience is valuable."
+  },
+  {
+    "id": 143,
+    "category": "Careers, Companies & Placements",
+    "question": "What is the difference between academic knowledge and practical skills?",
+    "answer": "Academic knowledge is what students learn through subjects and study.\nPractical skills are the abilities used to apply that knowledge.\nFor example, learning programming concepts is academic knowledge.\nWriting and testing a working program is a practical skill.\nAcademic learning explains why and how things work.\nPractical experience helps students use that knowledge in real situations."
+  },
+  {
+    "id": 144,
+    "category": "Careers, Companies & Placements",
+    "question": "Why should students develop skills along with their academic studies?",
+    "answer": "Academic qualifications provide important subject knowledge.\nSkills help students apply that knowledge to real tasks.\nEmployers may assess communication, teamwork and practical ability.\nProjects and internships can help students gain experience.\nLearning skills also helps students adapt to new technologies.\nBoth academic study and skill development support career growth."
+  },
+  {
+    "id": 145,
+    "category": "Careers, Companies & Placements",
+    "question": "How can students develop job-ready skills while studying in college?",
+    "answer": "Students can practise programming and other skills regularly.\nThey can build small projects related to their interests.\nInternships and workshops can provide practical experience.\nThey can improve communication, teamwork and presentation skills.\nA portfolio can showcase projects and achievements.\nConsistent practice helps students prepare for entry-level jobs."
+  },
+  {
+    "id": 146,
+    "category": "Careers, Companies & Placements",
+    "question": "Will Artificial Intelligence replace human jobs in the future?",
+    "answer": "AI may automate some tasks and change how many jobs are performed.\nJobs with repetitive tasks may be affected more quickly.\nAI can also create new roles and increase productivity.\nMany jobs still require human judgement, responsibility and communication.\nThe impact will differ across industries and job roles.\nLearning new skills can help workers adapt to these changes."
+  },
+  {
+    "id": 147,
+    "category": "Careers, Companies & Placements",
+    "question": "Which jobs are most likely to be affected by AI?",
+    "answer": "Jobs with repetitive and predictable tasks may be more exposed to automation.\nExamples include some data-entry and basic administrative tasks.\nSome customer-service and document-processing tasks may also be automated.\nAI tools can assist with routine coding and content-related work.\nHowever, entire jobs are not always replaced by a single tool.\nThe impact depends on the task, workplace and level of human oversight."
+  },
+  {
+    "id": 148,
+    "category": "Careers, Companies & Placements",
+    "question": "What can students do to reduce the risk of being replaced by AI?",
+    "answer": "Students can learn to use AI tools effectively and responsibly.\nThey should develop problem-solving and critical-thinking skills.\nPractical projects help them apply knowledge beyond routine tasks.\nCommunication, teamwork and creativity are valuable human skills.\nThey should keep learning as technology and job requirements change.\nThe goal is to work effectively with AI, not compete with it at every task."
+  },
+  {
+    "id": 149,
+    "category": "Careers, Companies & Placements",
+    "question": "What skills should students learn to work effectively with AI?",
+    "answer": "Students should build strong fundamentals in their chosen subject.\nDigital literacy and basic programming can be useful.\nThey should learn how to write clear prompts and check AI outputs.\nData analysis and problem-solving skills are valuable.\nCommunication, teamwork and ethical judgement also matter.\nThe best skills depend on the student's career goal."
+  },
+  {
+    "id": 150,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the top 10 most popular IT job roles?",
+    "answer": "Common IT job roles include:\n\n1. Software Developer\n2. Web Developer\n3. Data Analyst\n4. Data Scientist\n5. AI Engineer\n6. Machine Learning Engineer\n7. Cybersecurity Analyst\n8. Cloud Engineer\n9. DevOps Engineer\n10. IT Support Specialist\n    Job demand varies by location, experience and industry."
+  },
+  {
+    "id": 151,
+    "category": "Careers, Companies & Placements",
+    "question": "What does a Software Developer do?",
+    "answer": "A Software Developer designs and builds computer programs.\nThey write, test and maintain software code.\nThey work with other developers, designers and project teams.\nThey fix errors and improve existing applications.\nThey may develop websites, mobile apps or desktop software.\nProgramming, teamwork and problem-solving are important skills."
+  },
+  {
+    "id": 152,
+    "category": "Careers, Companies & Placements",
+    "question": "What does a Data Analyst do?",
+    "answer": "A Data Analyst collects and examines data.\nThey clean and organize data to make it useful.\nThey use tools such as spreadsheets, SQL and visualization software.\nThey identify patterns and explain what the data shows.\nTheir findings help organizations make informed decisions.\nAttention to detail and communication are important skills."
+  },
+  {
+    "id": 153,
+    "category": "Careers, Companies & Placements",
+    "question": "What does an AI Engineer do?",
+    "answer": "An AI Engineer develops systems that perform tasks using AI.\nThey may work with machine learning models and data.\nThey test models and evaluate how well they perform.\nThey may build AI features into apps and business systems.\nProgramming, mathematics and data skills are useful.\nAI Engineers also consider reliability, privacy and responsible use."
+  },
+  {
+    "id": 154,
+    "category": "Careers, Companies & Placements",
+    "question": "What does a Cybersecurity Analyst do?",
+    "answer": "A Cybersecurity Analyst helps protect computer systems and data.\nThey monitor systems for suspicious activity and security risks.\nThey investigate alerts and help respond to security incidents.\nThey may test systems and recommend security improvements.\nKnowledge of networks, operating systems and security tools is useful.\nCareful analysis and attention to detail are important."
+  },
+  {
+    "id": 155,
+    "category": "Careers, Companies & Placements",
+    "question": "What skills are required to get an entry-level IT job?",
+    "answer": "The required skills depend on the role and employer.\nBasic computer knowledge and problem-solving are useful foundations.\nProgramming, databases or networking may be needed for technical roles.\nCommunication and teamwork are important in most workplaces.\nProjects and internships can demonstrate practical ability.\nA resume and portfolio can help show relevant skills."
+  },
+  {
+    "id": 156,
+    "category": "Careers, Companies & Placements",
+    "question": "Which programming languages should beginners learn for IT jobs?",
+    "answer": "Python is a beginner-friendly language used in many fields.\nC helps students understand programming fundamentals.\nJava is widely used in enterprise software and backend development.\nJavaScript is important for interactive websites and web applications.\nSQL is useful for working with relational databases.\nBeginners should choose languages based on their career goals and practise regularly."
+  },
+  {
+    "id": 157,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the top 10 best government jobs in India?",
+    "answer": "Popular government job options include:\n\n1. Civil Services Officer\n2. State Civil Services Officer\n3. Indian Forest Service Officer\n4. Government Engineer\n5. Public-Sector Bank Officer\n6. Railway Officer\n7. Defence Services Officer\n8. Government Doctor\n9. Government Teacher or Professor\n10. Scientific or Research Officer\n    The best job depends on qualifications, interests and eligibility."
+  },
+  {
+    "id": 158,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the educational qualifications required for government jobs in India?",
+    "answer": "Qualifications depend on the department and job position.\nMany clerical and support roles require a 10th or 12th qualification.\nSeveral officer and graduate-level posts require a bachelor's degree.\nEngineering posts may require a relevant engineering degree.\nSome roles have age limits, physical standards or professional requirements.\nCandidates should check the official recruitment notification before applying."
+  },
+  {
+    "id": 159,
+    "category": "Careers, Companies & Placements",
+    "question": "What government job opportunities are available for engineering graduates?",
+    "answer": "Engineering graduates can apply for technical posts in government departments.\nSome public-sector companies recruit engineers through their own selection processes.\nEngineering roles may be available in railways and public works departments.\nCertain posts require GATE scores or other competitive examinations.\nDefence and research organizations also recruit eligible engineers.\nEligibility depends on the branch, vacancy and recruitment rules."
+  },
+  {
+    "id": 160,
+    "category": "Careers, Companies & Placements",
+    "question": "What government job opportunities are available for B.Tech AI and Data Science students?",
+    "answer": "AI and Data Science graduates can apply for eligible IT and technical posts.\nSome government departments recruit data analysts and software professionals.\nResearch organizations may offer roles involving data, computing and AI.\nPublic-sector companies may recruit graduates for suitable technical positions.\nMany general graduate-level government exams are also open to eligible candidates.\nStudents should check each notification for accepted degrees and branch requirements."
+  },
+  {
+    "id": 161,
+    "category": "Careers, Companies & Placements",
+    "question": "What competitive exams should students prepare for to get government jobs?",
+    "answer": "UPSC Civil Services is an option for eligible graduate candidates.\nSSC conducts examinations for various central government positions.\nIBPS and SBI conduct recruitment examinations for banking roles.\nRailway recruitment exams are available for different job categories.\nState Public Service Commissions conduct state-level recruitment exams.\nThe correct exam depends on the job, qualification and eligibility rules."
+  },
+  {
+    "id": 162,
+    "category": "Careers, Companies & Placements",
+    "question": "What is the difference between central government and state government jobs?",
+    "answer": "Central government jobs are under the Government of India.\nState government jobs are under a particular state government.\nCentral roles may involve national-level departments and services.\nState roles often serve departments and people within that state.\nRecruitment processes and eligibility rules differ by post.\nBoth types of jobs may offer stable employment and public-service opportunities."
+  },
+  {
+    "id": 163,
+    "category": "Careers, Companies & Placements",
+    "question": "How can students prepare for government jobs while studying in college?",
+    "answer": "Students should first choose the type of government job they want.\nThey should check the exam syllabus and eligibility requirements.\nA regular study schedule can help them prepare alongside college subjects.\nThey can practise previous question papers and mock tests.\nReading current affairs may be useful for many competitive exams.\nThey should balance exam preparation with their degree studies."
+  },
+  {
+    "id": 164,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the best career options after completing a B.Tech degree?",
+    "answer": "Graduates can consider career options such as:\n\n1. Software Developer\n2. Data Analyst\n3. AI or Machine Learning Engineer\n4. Cybersecurity Analyst\n5. Cloud or DevOps Engineer\n6. Government or Public-Sector Employee\n7. Higher Studies or Research\n8. Entrepreneur or Startup Founder\n   The best choice depends on interests, skills and long-term goals."
+  },
+  {
+    "id": 165,
+    "category": "Careers, Companies & Placements",
+    "question": "What skills are required for different IT job roles?",
+    "answer": "Software Developers need programming and software-design fundamentals.\nData Analysts benefit from SQL, spreadsheets and data visualization.\nAI Engineers need programming, mathematics and machine-learning knowledge.\nCybersecurity Analysts need networking and security fundamentals.\nCloud and DevOps roles use cloud platforms, scripting and automation.\nCommunication and continuous learning are useful across IT careers."
+  },
+  {
+    "id": 166,
+    "category": "Careers, Companies & Placements",
+    "question": "How can a fresher get their first job in the IT industry?",
+    "answer": "A fresher should choose a role and learn its basic skills.\nThey can build projects to demonstrate what they can do.\nA clear resume should highlight education, skills and projects.\nInternships and college placement activities can provide opportunities.\nPractising interviews and coding questions can improve confidence.\nApplying consistently and learning from feedback can help them progress."
+  },
+  {
+    "id": 167,
+    "category": "Tech Leaders & AI",
+    "question": "What is GPT-6, and how is it different from earlier AI models?",
+    "answer": "GPT-6 is an AI model family developed by OpenAI.\nDifferent models in the family may be designed for different tasks.\nSome versions focus on reasoning, coding and complex professional work.\nThey can help with writing, research and solving problems.\nCapabilities and availability depend on the specific model and product.\nAI models can make mistakes, so important information should be checked."
+  },
+  {
+    "id": 168,
+    "category": "Tech Leaders & AI",
+    "question": "What is GPT-6 Astra, and how is it different from other AI models?",
+    "answer": "GPT-6 Astra is an OpenAI reasoning model for complex coding and professional work.\nIt is designed to support tasks such as research and document creation.\nIt can also assist with computer-use tasks when tools are available.\nAstra is intended to handle multi-step work with careful reasoning.\nIts performance and features differ from other models.\nAvailability depends on the product and access provided."
+  },
+  {
+    "id": 169,
+    "category": "Tech Leaders & AI",
+    "question": "How might advanced AI systems change education, jobs, and daily life in the future?",
+    "answer": "AI may help students receive explanations and learning support.\nIt may automate routine tasks and assist people at work.\nSome existing jobs may change, while new roles may emerge.\nAI tools could support healthcare, research and everyday services.\nPeople will still need judgement, creativity and responsibility.\nLearning new skills and using AI carefully can help people adapt."
+  },
+  {
+    "id": 170,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the top 10 IT companies in the world?",
+    "answer": "Some well-known global IT and technology companies are:\n\n1. Google\n2. Microsoft\n3. IBM\n4. Accenture\n5. Cognizant\n6. Wipro\n7. Tata Consultancy Services (TCS)\n8. Capgemini\n9. Amazon\n10. Infosys\n    These companies provide technology products, software services, consulting and digital solutions.\n    This is a list of major companies, not a fixed ranking.\n    Their size and ranking can change depending on the method used."
+  },
+  {
+    "id": 171,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Google do?",
+    "answer": "Google is a global technology company known for its search engine.\nIt provides services such as Gmail, Google Maps, YouTube and Google Cloud.\nIt develops products related to software, mobile technology and artificial intelligence.\nGoogle also offers tools for businesses, developers and students.\nIts employees work in areas such as software engineering, data, design and cloud technology.\nGoogle has offices and teams in several countries, including India."
+  },
+  {
+    "id": 172,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Microsoft do?",
+    "answer": "Microsoft is a global technology company that develops software and digital services.\nIt is known for Windows, Microsoft 365, Azure and other business tools.\nIt provides cloud computing, cybersecurity and AI-related products.\nMicrosoft also develops software for personal computers, businesses and developers.\nIts employees work in areas such as software development, cloud engineering and data.\nMicrosoft operates globally and has offices in India."
+  },
+  {
+    "id": 173,
+    "category": "Careers, Companies & Placements",
+    "question": "What does IBM do?",
+    "answer": "IBM is a technology company that provides software, consulting and IT services.\nIt works in areas such as cloud computing, AI, cybersecurity and data.\nIBM helps businesses build and manage technology systems.\nIt also provides services for large organizations and industries.\nIts employees work in software, consulting, technical support and research.\nIBM has a long history in computing and operates in many countries."
+  },
+  {
+    "id": 174,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Accenture do?",
+    "answer": "Accenture is a global professional services and technology company.\nIt helps businesses improve their operations using technology.\nIts services include IT consulting, cloud computing, cybersecurity and AI.\nAccenture also supports digital transformation and software development projects.\nEmployees may work with clients from different industries and countries.\nIt offers career opportunities in technology, consulting and business operations."
+  },
+  {
+    "id": 175,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Cognizant do?",
+    "answer": "Cognizant is a global IT services and consulting company.\nIt helps businesses develop, maintain and improve technology systems.\nIts services include software development, digital engineering and IT consulting.\nIt also works in data, cloud computing and AI-related projects.\nEmployees may support clients in healthcare, banking and other industries.\nCognizant recruits graduates for various entry-level technology and business roles."
+  },
+  {
+    "id": 176,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Wipro do?",
+    "answer": "Wipro is an Indian multinational IT services and consulting company.\nIt provides software services, IT consulting and digital transformation solutions.\nIts work includes cloud computing, cybersecurity, data and AI.\nWipro helps organizations manage and improve their technology systems.\nIts employees work in technical, consulting and business-support roles.\nWipro operates in India and many other countries."
+  },
+  {
+    "id": 177,
+    "category": "Careers, Companies & Placements",
+    "question": "What does TCS do?",
+    "answer": "Tata Consultancy Services (TCS) is a major Indian IT services company.\nIt provides software development, consulting and business technology services.\nTCS works in areas such as cloud computing, data, AI and cybersecurity.\nIt helps businesses build and maintain digital systems.\nIt recruits graduates for various technical and non-technical roles.\nTCS has offices and clients across many countries."
+  },
+  {
+    "id": 178,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Capgemini do?",
+    "answer": "Capgemini is a global technology services and consulting company.\nIt helps businesses develop and improve their digital systems.\nIts services include software engineering, cloud computing and cybersecurity.\nIt also works in data, AI and business consulting.\nEmployees may work on projects for clients from different industries.\nCapgemini recruits graduates for technology and consulting roles."
+  },
+  {
+    "id": 179,
+    "category": "Careers, Companies & Placements",
+    "question": "What does Amazon do?",
+    "answer": "Amazon is a global company known for online shopping and digital services.\nIt also provides cloud computing through Amazon Web Services (AWS).\nAmazon develops software, devices and technology for its businesses.\nIts technology teams work in areas such as software, data and cloud systems.\nEmployees may work in software engineering, operations and customer-focused roles.\nAmazon has offices and technology teams in several countries, including India."
+  },
+  {
+    "id": 180,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Google?",
+    "answer": "To apply for a job at Google, first choose a role that matches your skills.\nLearn the required programming languages and technical fundamentals.\nBuild projects that demonstrate your problem-solving ability.\nPractise coding questions and prepare for technical interviews.\nCreate a clear resume and apply through Google's official careers website.\nInternships and relevant experience may also help you prepare."
+  },
+  {
+    "id": 181,
+    "category": "Careers, Companies & Placements",
+    "question": "What should I learn to get a job at Microsoft?",
+    "answer": "Start by choosing a role such as software development or cloud engineering.\nLearn programming, data structures and problem-solving.\nBuild projects that demonstrate your technical skills.\nPractise coding questions and explain your solutions clearly.\nCheck the skills and qualifications listed in the job description.\nApply through Microsoft's official careers website and prepare for interviews."
+  },
+  {
+    "id": 182,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at IBM?",
+    "answer": "Choose a role that matches your interests and qualifications.\nLearn the technical skills mentioned in the job description.\nPractise programming, aptitude and interview questions as required.\nBuild projects or gain experience through internships.\nPrepare a resume that clearly explains your skills and projects.\nApply through IBM's official careers website or eligible campus recruitment."
+  },
+  {
+    "id": 183,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Accenture?",
+    "answer": "Check Accenture's careers website for entry-level roles and eligibility.\nLearn the skills required for the role you want.\nPractise aptitude, communication and technical questions.\nPrepare to explain your projects and college experience.\nKeep your resume clear and accurate.\nApply through official recruitment channels and follow the selection instructions."
+  },
+  {
+    "id": 184,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Cognizant?",
+    "answer": "Start by checking Cognizant's entry-level job requirements.\nLearn the programming and technical skills needed for your chosen role.\nPractise aptitude tests and basic coding questions.\nPrepare to discuss your projects and explain your approach.\nKeep your resume updated with relevant skills and achievements.\nApply through Cognizant's official careers website or campus recruitment."
+  },
+  {
+    "id": 185,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Wipro?",
+    "answer": "Check Wipro's official careers page for fresher opportunities.\nRead the eligibility criteria and skills required for each role.\nPractise programming, aptitude and communication skills.\nBuild projects that show your ability to solve problems.\nPrepare your resume and practise common interview questions.\nApply through official channels and complete the recruitment process."
+  },
+  {
+    "id": 186,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at TCS?",
+    "answer": "Check TCS's official careers website and your college placement announcements.\nRead the eligibility rules for the role you want.\nPractise aptitude, programming and problem-solving questions.\nLearn to explain your projects and technical concepts clearly.\nPrepare a resume that highlights your skills and achievements.\nApply through the official process and attend the required assessments."
+  },
+  {
+    "id": 187,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Capgemini?",
+    "answer": "Look for fresher roles on Capgemini's official careers website.\nCheck the eligibility and technical skills required for each position.\nPractise aptitude, coding and communication skills.\nBuild projects that demonstrate your practical knowledge.\nPrepare for technical and HR interview questions.\nApply through official recruitment channels and follow their instructions."
+  },
+  {
+    "id": 188,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Amazon?",
+    "answer": "Choose a role such as software development, cloud technology or operations.\nRead the job description and learn the skills it requires.\nFor software roles, practise coding, data structures and problem-solving.\nPrepare to explain your projects and decisions clearly.\nCreate a resume that highlights relevant skills and experience.\nApply through Amazon's official jobs website and prepare for its interview process."
+  },
+  {
+    "id": 189,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I get a job at Infosys?",
+    "answer": "Check Infosys's official careers website for fresher opportunities.\nRead the eligibility rules and skills required for the role.\nPractise aptitude, programming and communication skills.\nBuild projects and prepare to explain what you learned from them.\nKeep your resume clear and accurate.\nApply through official recruitment channels and prepare for assessments and interviews."
+  },
+  {
+    "id": 190,
+    "category": "Careers, Companies & Placements",
+    "question": "What is an internship, and why is it useful for students?",
+    "answer": "An internship is a short-term work experience related to a career or field of study.\nStudents may work with a company, organization or research team.\nIt helps them understand how classroom knowledge is used in real work.\nInterns may learn new tools, complete tasks and work with professionals.\nAn internship can help students build skills and understand job expectations.\nStudents should check the role, duration, requirements and whether it is paid."
+  },
+  {
+    "id": 191,
+    "category": "Careers, Companies & Placements",
+    "question": "What is campus placement?",
+    "answer": "Campus placement is a recruitment process organized through a college.\nCompanies may visit the college or conduct online recruitment for students.\nEligible students apply through the college placement office.\nThe process may include aptitude tests, coding tests and interviews.\nSelected students may receive a job offer from the company.\nStudents should follow the college's placement rules and application deadlines."
+  },
+  {
+    "id": 192,
+    "category": "Careers, Companies & Placements",
+    "question": "What should I include in my resume as a fresher?",
+    "answer": "A fresher's resume should include contact details and educational qualifications.\nAdd relevant technical skills and programming languages you know.\nMention college projects and briefly explain what you contributed.\nInclude internships, certifications or achievements if you have them.\nKeep the information accurate, clear and easy to read.\nAvoid adding skills or experience that you cannot explain in an interview."
+  },
+  {
+    "id": 193,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I build projects to improve my chances of getting a job?",
+    "answer": "Start with a small project that solves a clear problem.\nChoose tools and programming languages suitable for the project.\nBuild it step by step and test that it works correctly.\nWrite a short explanation of the project and your contribution.\nKeep the code organized and save it in a portfolio or code repository.\nBe ready to explain your choices and what you learned."
+  },
+  {
+    "id": 194,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I find an internship while studying in college?",
+    "answer": "Check your college placement office and department announcements.\nSearch official company career pages for student internship opportunities.\nUse trusted job platforms and verify the company before applying.\nPrepare a resume that highlights your skills and college projects.\nApply to roles that match your current knowledge and eligibility.\nAvoid internships that ask for suspicious payments or sensitive information."
+  },
+  {
+    "id": 195,
+    "category": "Careers, Companies & Placements",
+    "question": "What are the common stages in an IT company's recruitment process?",
+    "answer": "The process depends on the company and job role.\nIt may begin with an application and eligibility screening.\nSome companies conduct aptitude or online assessment tests.\nTechnical interviews may check coding, concepts and project knowledge.\nAn HR interview may discuss communication, interests and job expectations.\nSelected candidates may receive an offer after verification and approval."
+  },
+  {
+    "id": 196,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I prepare for aptitude tests in IT placements?",
+    "answer": "Understand the topics listed in the company's test pattern.\nPractise basic mathematics, logical reasoning and verbal questions.\nSolve questions regularly and review mistakes.\nUse timed practice to improve speed and accuracy.\nLearn simple methods instead of memorizing answers.\nCheck the official instructions before taking the actual test."
+  },
+  {
+    "id": 197,
+    "category": "Careers, Companies & Placements",
+    "question": "How should I prepare for a technical interview?",
+    "answer": "Revise the fundamentals related to the job you are applying for.\nPractise coding or technical questions at your current skill level.\nUnderstand every project and skill mentioned in your resume.\nExplain your approach clearly, including how you solve problems.\nIf you do not know an answer, be honest and explain what you do know.\nPractise speaking through your solutions before the interview."
+  },
+  {
+    "id": 198,
+    "category": "Careers, Companies & Placements",
+    "question": "How can I improve my communication skills for job interviews?",
+    "answer": "Practise explaining your ideas in simple and clear sentences.\nRead or speak in English regularly if the interview requires it.\nPrepare a short introduction about your education and interests.\nPractise describing your projects and skills aloud.\nListen carefully to each question before answering.\nClear communication matters more than using complicated words."
+  },
+  {
+    "id": 199,
+    "category": "Careers, Companies & Placements",
+    "question": "What should I do every year of college to prepare for an IT career?",
+    "answer": "In the first year, build programming and computer fundamentals.\nIn the second year, practise problem-solving and complete small projects.\nIn the third year, explore internships and develop role-specific skills.\nIn the final year, prepare for placements, interviews and aptitude tests.\nKeep your resume and project portfolio updated.\nThroughout college, learn consistently and check official job requirements."
+  },
+  {
+    "id": 200,
+    "category": "India & General Knowledge",
+    "question": "What is the full form of ISRO, and what does it mean?",
+    "answer": "ISRO stands for the Indian Space Research Organisation. It is the national space agency of India, operating under the Department of Space. Established in 1969 by Dr. Vikram Sarabhai, its main goal is to harness space technology for national development. ISRO designs, builds, and launches satellites for communication, weather forecasting, navigation, and disaster management. It also conducts advanced space science research and planetary exploration, including the famous Chandrayaan (Moon) and Mangalyaan (Mars) missions. Headquartered in Bengaluru, ISRO is globally recognized for achieving complex space missions at highly cost-effective budgets."
+  }
+]

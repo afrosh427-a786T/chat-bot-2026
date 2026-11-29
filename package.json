@@ -1,0 +1,21 @@
+{
+  "name": "my-chatbot",
+  "version": "1.0.0",
+  "description": "My Chatbot - A functional rule-based Q&A web application with a 200-question built-in knowledge database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.js"
+  },
+  "keywords": [
+    "chatbot",
+    "rule-based",
+    "qa",
+    "express",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
