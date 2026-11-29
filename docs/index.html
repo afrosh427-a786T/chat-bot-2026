@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>My Chatbot</title>
+  <!-- PWA: Web App Manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <!-- PWA: Theme color for Android Chrome address bar -->
+  <meta name="theme-color" content="#0d9488" />
+  <!-- PWA: Apple Touch Icon for iOS "Add to Home Screen" -->
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <!-- PWA: Fallback favicon (PNG) -->
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M18 22c0-3.3 2.7-6 6-6h16c3.3 0 6 2.7 6 6v14c0 3.3-2.7 6-6 6H29l-9 7v-7h-2c-3.3 0-6-2.7-6-6V22z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='29' r='2.5' fill='%23ffffff'/%3E%3Ccircle cx='32' cy='29' r='2.5' fill='%23ffffff'/%3E%3Ccircle cx='39' cy='29' r='2.5' fill='%23ffffff'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -336,5 +344,54 @@
 
   <script src="matcher.js"></script>
   <script src="app.js"></script>
+
+  <!-- PWA: Service Worker registration + optional install prompt -->
+  <script>
+    // Register service worker scoped to /chat-bot-2026/
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker
+          .register('sw.js', { scope: '/chat-bot-2026/' })
+          .then(function (reg) {
+            console.log('[SW] Registered, scope:', reg.scope);
+          })
+          .catch(function (err) {
+            console.warn('[SW] Registration failed:', err);
+          });
+      });
+    }
+
+    // Capture the browser's native install prompt (Chrome on Android).
+    // We store it and show a small install banner in the sidebar when available.
+    // We never fake a popup — if the browser does not fire this event, no banner appears.
+    var _deferredInstallPrompt = null;
+
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      _deferredInstallPrompt = e;
+
+      // Show install banner
+      var banner = document.getElementById('pwaInstallBanner');
+      if (banner) banner.hidden = false;
+    });
+
+    window.addEventListener('appinstalled', function () {
+      _deferredInstallPrompt = null;
+      var banner = document.getElementById('pwaInstallBanner');
+      if (banner) banner.hidden = true;
+      console.log('[PWA] Installed successfully');
+    });
+
+    window.triggerPWAInstall = function () {
+      if (!_deferredInstallPrompt) return;
+      _deferredInstallPrompt.prompt();
+      _deferredInstallPrompt.userChoice.then(function (result) {
+        console.log('[PWA] Install choice:', result.outcome);
+        _deferredInstallPrompt = null;
+        var banner = document.getElementById('pwaInstallBanner');
+        if (banner) banner.hidden = true;
+      });
+    };
+  </script>
 </body>
 </html>
