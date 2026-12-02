@@ -3,7 +3,7 @@
    Scope: /  (Express serves from root)
    ============================================================= */
 
-const CACHE_NAME = 'my-chatbot-local-v1';
+const CACHE_NAME = 'my-chatbot-local-v2';
 const BASE = '/';
 
 const STATIC_ASSETS = [
